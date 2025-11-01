@@ -1,0 +1,9 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+.myCard{
+    width: 500px;
+    margin: 40px auto;
+}
