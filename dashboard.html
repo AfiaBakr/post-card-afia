@@ -48,20 +48,22 @@
       <span id="userDisplay"></span>
     </div>
 
-    
     <!-- post card -->
-    <div class="container card myCard">
-      <label for="title" class="form-label">Title</label>
-      <input type="text" class="form-control" id="title" />
+    <div class="container d-flex">
+      <div class="row">
+        <div class="col-4 card myCard">
+          <label for="title" class="form-label">Title</label>
+          <input type="text" class="form-control" id="title" />
 
-      <div class="mb-3">
-        <label for="message" class="form-label">Message</label>
-        <textarea class="form-control" id="message" rows="3"></textarea>
+          <div class="mb-3">
+            <label for="message" class="form-label">Message</label>
+            <textarea class="form-control" id="message" rows="3"></textarea>
+          </div>
+
+          <button class="btn mybtn" type="button" onclick="post()">Post</button>
+        </div>
+        <div class="col-4" id="postCard"></div>
       </div>
-
-      <button type="button" onclick="post()">Post</button>
-
-      <div id="postCard"></div>
     </div>
 
     <script
